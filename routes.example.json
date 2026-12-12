@@ -1,0 +1,13 @@
+{
+  "port": 18761,
+  "probeSeconds": 600,
+  "expectedTokens": 512,
+  "firstMs": 25000,
+  "idleMs": 60000,
+  "cooldownMs": 30000,
+  "routes": [
+    {"id":"east-ds","baseURL":"https://east.example.com/v1","model":"ds4.1","apiKeyEnv":"EAST_KEY"},
+    {"id":"west-ds","baseURL":"https://west.example.com/v1","model":"ds4.1","apiKeyEnv":"WEST_KEY"},
+    {"id":"west-glm","baseURL":"https://west.example.com/v1","model":"glm5.3","apiKeyEnv":"WEST_KEY"}
+  ]
+}

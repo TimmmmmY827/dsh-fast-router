@@ -1,0 +1,19 @@
+- insert:
+    - id: fast-router
+      name: dsh-fast-router
+- id: llm-pi-ai
+  config:
+    providers:
+      fast:
+        apiKeyEnv: DSH_ROUTER_KEY
+        api: openai-completions
+        baseURL: http://127.0.0.1:18761/v1
+        models:
+          - id: auto
+            name: Fast Auto
+            contextWindow: 128000
+# 如需默认启用，请取消以下四行注释并合并已有同名配置
+# - id: agent-default-model
+#   config:
+#     provider: fast
+#     model: auto

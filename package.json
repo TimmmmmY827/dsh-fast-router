@@ -1,0 +1,8 @@
+{
+  "name":"dsh-fast-router",
+  "version":"1.0.0",
+  "type":"module",
+  "main":"index.mjs",
+  "files":["index.mjs","router.mjs","cordis.patch.yml","routes.example.json"],
+  "dsh":{"bundle":{"patch":"./cordis.patch.yml"}}
+}
